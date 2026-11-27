@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Projects – Pushparaj C</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="pg"></div>
+<header><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/logo.jpg" alt="Pushparaj C"><span>Pushparaj C</span></a>
+  <nav>
+    <a href="index.html" data-t="n_home"></a>
+    <a href="about.html" data-t="n_about"></a>
+    <a href="experience.html" data-t="n_exp"></a>
+    <a class="active" href="projects.html" data-t="n_proj"></a>
+    <a href="gallery.html" data-t="n_gallery"></a>
+    <a href="contact.html" data-t="n_contact"></a>
+  </nav>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle Navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+  <div class="lang" role="group" aria-label="Language"><button data-l="ta" aria-pressed="false">தமிழ்</button><button data-l="en" aria-pressed="true">EN</button></div>
+</div></header>
+
+<main id="top">
+  <div class="page-head"><div class="wrap">
+    <div class="crumb"><a href="index.html" data-t="crumb_home"></a><span>/</span><span data-t="n_proj"></span></div>
+    <h1 data-t="pg_proj_t"></h1>
+    <p data-t="pg_proj_p"></p>
+  </div></div>
+
+  <section><div class="wrap">
+    <div class="filters" id="projFilters">
+      <button data-pf="all" aria-pressed="true" data-t="pf_all"></button>
+      <button data-pf="ai" aria-pressed="false" data-t="pf_ai"></button>
+      <button data-pf="emb" aria-pressed="false" data-t="pf_emb"></button>
+      <button data-pf="vlsi" aria-pressed="false" data-t="pf_vlsi"></button>
+    </div>
+
+    <div class="proj-grid">
+      <article class="p-card rv" data-cat="ai">
+        <div class="tl-top"><span class="badge" data-t="pr1_b"></span></div>
+        <h3 data-t="pr1_t"></h3>
+        <p data-t="pr1_p"></p>
+        <div class="tags"><span>AI</span><span>IoT</span><span>Smart Agriculture</span></div>
+        <button class="case-btn" data-case="cropiq" data-t="case_btn"></button>
+      </article>
+      <article class="p-card rv" data-cat="emb">
+        <div class="tl-top"><span class="badge" data-t="pr2_b"></span></div>
+        <h3 data-t="pr2_t"></h3>
+        <p data-t="pr2_p"></p>
+        <div class="tags"><span>Arduino</span><span>Embedded C</span><span>Security</span></div>
+        <button class="case-btn" data-case="smartlock" data-t="case_btn"></button>
+      </article>
+      <article class="p-card rv" data-cat="vlsi">
+        <div class="tl-top"><span class="badge gold" data-t="pr3_b"></span></div>
+        <h3 data-t="pr3_t"></h3>
+        <p data-t="pr3_p"></p>
+        <div class="tags"><span>ASIC</span><span>VLSI</span><span>Xilinx Vivado</span></div>
+        <button class="case-btn" data-case="asic" data-t="case_btn"></button>
+      </article>
+    </div>
+  </div></section>
+</main>
+
+<dialog id="caseDlg" class="case-dlg">
+  <button class="x" id="caseClose" aria-label="Close">×</button>
+  <span class="badge" id="csBadge"></span>
+  <h3 id="csTitle"></h3>
+  <h4 data-t="cs_prob"></h4>
+  <p id="csProb"></p>
+  <h4 data-t="cs_arch"></h4>
+  <p id="csArch"></p>
+  <h4 data-t="cs_stack"></h4>
+  <p id="csStack"></p>
+</dialog>
+
+<footer>
+  <img src="assets/logo.jpg" alt="Social Activist">
+  <div class="ft" data-t="tag"></div>
+  <div data-t="party"></div>
+  <div>© 2026 Pushparaj C</div>
+</footer>
+<button id="topBtn" aria-label="Back to top">↑</button>
+<script src="app.js"></script>
+</body>
+</html>

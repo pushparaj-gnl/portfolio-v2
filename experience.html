@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Experience &amp; Leadership – Pushparaj C</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="pg"></div>
+<header><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/logo.jpg" alt="Pushparaj C"><span>Pushparaj C</span></a>
+  <nav>
+    <a href="index.html" data-t="n_home"></a>
+    <a href="about.html" data-t="n_about"></a>
+    <a class="active" href="experience.html" data-t="n_exp"></a>
+    <a href="projects.html" data-t="n_proj"></a>
+    <a href="gallery.html" data-t="n_gallery"></a>
+    <a href="contact.html" data-t="n_contact"></a>
+  </nav>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle Navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+  <div class="lang" role="group" aria-label="Language"><button data-l="ta" aria-pressed="false">தமிழ்</button><button data-l="en" aria-pressed="true">EN</button></div>
+</div></header>
+
+<main id="top">
+  <div class="page-head"><div class="wrap">
+    <div class="crumb"><a href="index.html" data-t="crumb_home"></a><span>/</span><span data-t="n_exp"></span></div>
+    <h1 data-t="pg_exp_t"></h1>
+    <p data-t="pg_exp_p"></p>
+  </div></div>
+
+  <section><div class="wrap">
+    <div class="filters" id="expFilters">
+      <button data-ef="all" aria-pressed="true" data-t="ef_all"></button>
+      <button data-ef="work" aria-pressed="false" data-t="ef_work"></button>
+      <button data-ef="lead" aria-pressed="false" data-t="ef_lead"></button>
+    </div>
+
+    <div class="exp-grid">
+      <div id="colWork">
+        <h3 class="subhead" data-t="sh_work"></h3>
+        <div class="timeline">
+          <article class="tl-item rv">
+            <div class="tl-top"><h3 data-t="ex1_t"></h3><span class="badge" data-t="ex1_d"></span></div>
+            <p class="tl-org" data-t="ex1_o"></p>
+            <p class="tl-desc" data-t="ex1_p"></p>
+          </article>
+          <article class="tl-item rv">
+            <div class="tl-top"><h3 data-t="ex2_t"></h3><span class="badge" data-t="ex2_d"></span></div>
+            <p class="tl-org" data-t="ex2_o"></p>
+            <p class="tl-desc" data-t="ex2_p"></p>
+          </article>
+          <article class="tl-item rv">
+            <div class="tl-top"><h3 data-t="ex3_t"></h3><span class="badge" data-t="ex3_d"></span></div>
+            <p class="tl-org" data-t="ex3_o"></p>
+            <p class="tl-desc" data-t="ex3_p"></p>
+          </article>
+          <article class="tl-item rv">
+            <div class="tl-top"><h3 data-t="ex4_t"></h3><span class="badge" data-t="ex4_d"></span></div>
+            <p class="tl-org" data-t="ex4_o"></p>
+            <p class="tl-desc" data-t="ex4_p"></p>
+          </article>
+        </div>
+      </div>
+
+      <div id="colLead">
+        <h3 class="subhead gold" data-t="sh_lead"></h3>
+        <div class="lead-cards">
+          <article class="l-card rv">
+            <div class="tl-top"><h3 data-t="ld1_t"></h3><span class="badge gold">2026–2027</span></div>
+            <p data-t="ld1_p"></p>
+          </article>
+          <article class="l-card rv">
+            <div class="tl-top"><h3 data-t="ld2_t"></h3><span class="badge gold">2026–2027</span></div>
+            <p data-t="ld2_p"></p>
+          </article>
+          <article class="l-card rv">
+            <div class="tl-top"><h3 data-t="ld3_t"></h3><span class="badge gold" data-t="ld3_b"></span></div>
+            <p data-t="ld3_p"></p>
+          </article>
+          <article class="l-card rv">
+            <div class="tl-top"><h3 data-t="ld4_t"></h3><span class="badge gold" data-t="ld4_b"></span></div>
+            <p data-t="ld4_p"></p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div></section>
+</main>
+
+<footer>
+  <img src="assets/logo.jpg" alt="Social Activist">
+  <div class="ft" data-t="tag"></div>
+  <div data-t="party"></div>
+  <div>© 2026 Pushparaj C</div>
+</footer>
+<button id="topBtn" aria-label="Back to top">↑</button>
+<script src="app.js"></script>
+</body>
+</html>
