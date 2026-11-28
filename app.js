@@ -1,6 +1,5 @@
 let F = "all";
 let EF = "all";
-let PF = "all";
 let L = "en";
 
 const T = {
@@ -64,7 +63,7 @@ const T = {
     ld3_t: "Student Chief Coordinator", ld3_b: "112 Programs", ld3_p: "Orchestrated 112 college programs, cultural fests, technical symposiums, and institutional events.",
     ld4_t: "My Government Campus Ambassador", ld4_b: "Civic Outreach", ld4_p: "Representing civic engagement and youth governance initiatives on campus.",
 
-    pf_all: "All Projects", pf_ai: "AI & IoT", pf_emb: "Embedded", pf_vlsi: "VLSI",
+    h_proj: "Projects",
     pr1_b: "AI & IoT", pr1_t: "CropIQ (AgriSense AI)", pr1_p: "AI and IoT-powered smart crop monitoring system delivering real-time environmental sensing and intelligent agricultural insights.",
     pr2_b: "Embedded Systems", pr2_t: "Smart Lock System", pr2_p: "Automated microcontroller-based security access system engineered for reliable smart authentication.",
     pr3_b: "Ongoing • VLSI", pr3_t: "ASIC Smart Energy Meter", pr3_p: "Designing a custom ASIC-based smart energy metering architecture for accurate power monitoring and efficiency.",
@@ -141,7 +140,7 @@ const T = {
     ld3_t: "தலைமை மாணவ ஒருங்கிணைப்பாளர்", ld3_b: "112 நிகழ்வுகள்", ld3_p: "112 கல்லூரி நிகழ்வுகள், தொழில்நுட்பக் கருத்தரங்குகள் மற்றும் விழாக்களைத் தலைமையேற்று நடத்தினார்.",
     ld4_t: "My Government வளாகத் தூதர்", ld4_b: "குடிமைப் பணி", ld4_p: "கல்லூரி வளாகத்தில் இளைஞர் விழிப்புணர்வு மற்றும் குடிமைப் பங்கேற்புப் பணிகளை முன்னெடுக்கிறார்.",
 
-    pf_all: "அனைத்துத் திட்டங்கள்", pf_ai: "AI & IoT", pf_emb: "Embedded", pf_vlsi: "VLSI",
+    h_proj: "திட்டங்கள்",
     pr1_b: "AI & IoT", pr1_t: "CropIQ (AgriSense AI)", pr1_p: "நிகழ்நேர சுற்றுச்சூழல் உணரிகள் மூலம் பயிர்களைக் கண்காணித்து விவசாயத்திற்கு உதவும் AI & IoT அமைப்பு.",
     pr2_b: "Embedded Systems", pr2_t: "ஸ்மார்ட் பூட்டு அமைப்பு (Smart Lock)", pr2_p: "மைக்ரோகண்ட்ரோலர் அடிப்படையிலான பாதுகாப்பான தானியங்கி பூட்டு மற்றும் அங்கீகார அமைப்பு.",
     pr3_b: "நடைபெற்றுக் கொண்டிருக்கிறது • VLSI", pr3_t: "ASIC ஸ்மார்ட் மின் அளவி", pr3_p: "துல்லியமான மின் நுகர்வுக் கண்காணிப்புக்காக வடிவமைக்கப்படும் பிரத்யேக ASIC மின் அளவி.",
@@ -292,18 +291,6 @@ function render() {
     const colLead = document.getElementById("colLead");
     if (colWork) colWork.hidden = !(EF === "all" || EF === "work");
     if (colLead) colLead.hidden = !(EF === "all" || EF === "lead");
-  }
-
-  // Projects Page Filter
-  const projFilters = document.getElementById("projFilters");
-  if (projFilters) {
-    projFilters.querySelectorAll("button").forEach(b => {
-      b.setAttribute("aria-pressed", b.dataset.pf === PF);
-      b.onclick = () => { PF = b.dataset.pf; render(); };
-    });
-    document.querySelectorAll(".p-card[data-cat]").forEach(card => {
-      card.hidden = !(PF === "all" || card.dataset.cat === PF);
-    });
   }
 }
 
